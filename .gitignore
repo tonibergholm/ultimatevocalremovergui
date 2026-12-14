@@ -4,3 +4,6 @@ build/
 dist/
 /models/
 .DS_Store
+/iOS/Generated/
+xcuserdata/
+*.xcuserstate

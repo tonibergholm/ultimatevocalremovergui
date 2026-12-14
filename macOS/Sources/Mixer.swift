@@ -207,6 +207,7 @@ private final class AudioGraph {
         try FileManager.default.moveItem(at: temp, to: url)
     }
 
+    #if os(macOS)
     func bounce() {
         let snapshot = mix
         let folder = snapshot.channels[0].url.deletingLastPathComponent()
@@ -220,4 +221,5 @@ private final class AudioGraph {
             } catch { self.error = error.localizedDescription }
         }
     }
+    #endif
 }
